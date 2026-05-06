@@ -1,0 +1,55 @@
+.od-page { background: #f0f2f2; min-height: 100vh; padding: 20px 0 40px; }
+.od-container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.od-back { color: #007185; text-decoration: none; font-size: 14px; }
+.od-back:hover { text-decoration: underline; }
+.od-header { background: #fff; border-radius: 8px; padding: 20px 24px; margin-bottom: 16px; border: 1px solid #ddd; }
+.od-title-row { display: flex; align-items: center; gap: 16px; margin: 8px 0 4px; }
+.od-title-row h1 { font-size: 22px; color: #0f1111; margin: 0; }
+.od-status-badge { padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+.od-status-badge.status-processing { background: #fff3cd; color: #856404; }
+.od-status-badge.status-confirmed { background: #cce5ff; color: #004085; }
+.od-status-badge.status-shipped { background: #d1ecf1; color: #0c5460; }
+.od-status-badge.status-out-for-delivery { background: #d4edda; color: #155724; }
+.od-status-badge.status-delivered { background: #c3e6cb; color: #155724; }
+.od-id, .od-date { font-size: 13px; color: #565959; margin: 2px 0; }
+
+.od-tracker { background: #fff; border-radius: 8px; padding: 24px; margin-bottom: 16px; border: 1px solid #ddd; position: relative; }
+.od-tracker-line { position: absolute; top: 42px; left: 60px; right: 60px; height: 3px; background: #ddd; border-radius: 2px; }
+.od-tracker-fill { height: 100%; background: #f0a500; border-radius: 2px; transition: width 0.5s ease; }
+.od-tracker { display: flex; justify-content: space-between; align-items: flex-start; }
+.od-step { display: flex; flex-direction: column; align-items: center; gap: 8px; z-index: 1; position: relative; }
+.od-step-dot { width: 32px; height: 32px; border-radius: 50%; background: #ddd; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: #999; border: 3px solid #fff; box-shadow: 0 0 0 2px #ddd; }
+.od-step.completed .od-step-dot { background: #f0a500; color: #fff; box-shadow: 0 0 0 2px #f0a500; }
+.od-step.active .od-step-dot { background: #f90; color: #fff; box-shadow: 0 0 0 2px #f90, 0 0 0 5px #fff3cd; }
+.od-step span { font-size: 11px; color: #767676; text-align: center; max-width: 70px; }
+.od-step.completed span, .od-step.active span { color: #0f1111; font-weight: 600; }
+
+.od-grid { display: grid; grid-template-columns: 1fr 340px; gap: 16px; }
+.od-section { background: #fff; border-radius: 8px; padding: 20px 24px; border: 1px solid #ddd; margin-bottom: 16px; }
+.od-section h2 { font-size: 16px; color: #0f1111; margin: 0 0 16px; padding-bottom: 12px; border-bottom: 1px solid #eee; }
+.od-sidebar { display: flex; flex-direction: column; }
+
+.od-item { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #f0f0f0; }
+.od-item:last-child { border-bottom: none; }
+.od-item img { width: 80px; height: 80px; object-fit: contain; border: 1px solid #eee; border-radius: 4px; }
+.od-item-info { flex: 1; }
+.od-item-title { color: #007185; text-decoration: none; font-size: 14px; display: block; margin-bottom: 4px; }
+.od-item-title:hover { color: #c7511f; }
+.od-item-qty { font-size: 13px; color: #565959; }
+.od-item-price { font-size: 13px; color: #565959; }
+.od-item-total { font-weight: 700; font-size: 15px; color: #0f1111; white-space: nowrap; }
+
+.od-address p { font-size: 14px; color: #0f1111; margin: 3px 0; }
+.od-addr-name { font-weight: 700; font-size: 15px !important; }
+.od-pay-row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; }
+.pay-status.paid { color: #007600; font-weight: 600; }
+.pay-status.pending { color: #c7511f; font-weight: 600; }
+.od-sum-row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; color: #565959; }
+.od-sum-row.total { border-top: 2px solid #eee; margin-top: 8px; padding-top: 12px; font-size: 17px; font-weight: 700; color: #0f1111; }
+.od-error { text-align: center; padding: 60px 20px; }
+.od-error a { color: #f0a500; }
+@media (max-width: 768px) {
+  .od-grid { grid-template-columns: 1fr; }
+  .od-tracker { overflow-x: auto; }
+  .od-tracker-line { display: none; }
+}

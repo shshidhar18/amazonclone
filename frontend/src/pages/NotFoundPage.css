@@ -1,0 +1,14 @@
+.nf-page { background: #fff; min-height: 80vh; display: flex; align-items: center; justify-content: center; padding: 40px 16px; }
+.nf-container { text-align: center; max-width: 500px; }
+.nf-logo { font-size: 36px; font-weight: 900; color: #232f3e; letter-spacing: -1px; margin-bottom: 16px; font-family: 'Georgia', serif; }
+.nf-code { font-size: 96px; font-weight: 900; color: #f0a500; line-height: 1; margin-bottom: 16px; }
+.nf-container h1 { font-size: 22px; color: #0f1111; margin: 0 0 10px; }
+.nf-container > p { color: #565959; font-size: 15px; margin: 0 0 24px; }
+.nf-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
+.nf-home-btn { background: #f0a500; color: #fff; padding: 10px 24px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 14px; }
+.nf-home-btn:hover { background: #e09400; }
+.nf-browse-btn { background: #fff; color: #0f1111; padding: 10px 24px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid #ddd; }
+.nf-browse-btn:hover { background: #f7f7f7; }
+.nf-box { background: #f7f7f7; border: 1px solid #eee; border-radius: 8px; padding: 20px; }
+.nf-box-icon { font-size: 32px; margin-bottom: 8px; }
+.nf-box p { color: #565959; font-size: 14px; margin: 0; }

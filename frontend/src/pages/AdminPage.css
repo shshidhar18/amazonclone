@@ -1,0 +1,53 @@
+.admin-page { background: #f0f2f2; min-height: 100vh; padding: 24px 16px 48px; }
+.admin-container { max-width: 1200px; margin: 0 auto; }
+.admin-header h1 { font-size: 24px; color: #0f1111; margin-bottom: 20px; }
+.admin-tabs { display: flex; gap: 4px; background: #fff; border-radius: 8px; padding: 6px; border: 1px solid #ddd; margin-bottom: 20px; width: fit-content; }
+.admin-tabs button { padding: 8px 20px; border: none; background: none; border-radius: 6px; font-size: 14px; cursor: pointer; color: #565959; transition: all 0.2s; }
+.admin-tabs button.active { background: #232f3e; color: #fff; font-weight: 600; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+.stat-card { background: #fff; border-radius: 8px; border: 1px solid #ddd; padding: 20px; display: flex; align-items: center; gap: 16px; }
+.stat-icon { font-size: 32px; }
+.stat-card p { font-size: 13px; color: #565959; margin: 0 0 4px; }
+.stat-card h3 { font-size: 22px; color: #0f1111; margin: 0; }
+.stat-card.revenue { border-left: 4px solid #f0a500; }
+.stat-card.orders { border-left: 4px solid #007185; }
+.stat-card.products { border-left: 4px solid #c7511f; }
+.stat-card.users { border-left: 4px solid #5f4b8b; }
+.recent-orders-section h2 { font-size: 18px; color: #0f1111; margin: 0 0 16px; }
+.admin-section { }
+.admin-section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.admin-section-header h2 { font-size: 18px; color: #0f1111; margin: 0; }
+.add-btn { background: #f0a500; color: #fff; border: none; padding: 9px 20px; border-radius: 6px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.add-btn:hover { background: #e09400; }
+.admin-table { width: 100%; background: #fff; border-radius: 8px; border: 1px solid #ddd; border-collapse: collapse; overflow: hidden; }
+.admin-table th { background: #232f3e; color: #fff; padding: 12px 16px; font-size: 13px; text-align: left; }
+.admin-table td { padding: 12px 16px; font-size: 13px; color: #0f1111; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover td { background: #fafafa; }
+.mono { font-family: monospace; color: #565959; }
+.table-img { width: 44px; height: 44px; object-fit: contain; border-radius: 4px; border: 1px solid #eee; }
+.product-title-cell { max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.low-stock { color: #c00; font-weight: 700; }
+.delete-btn { background: #c00; color: #fff; border: none; padding: 5px 12px; border-radius: 4px; font-size: 12px; cursor: pointer; }
+.delete-btn:hover { background: #a00; }
+.status-select { padding: 5px 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; cursor: pointer; }
+.badge { padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+.badge-processing { background: #fff3cd; color: #856404; }
+.badge-confirmed { background: #cce5ff; color: #004085; }
+.badge-shipped { background: #d1ecf1; color: #0c5460; }
+.badge-out-for-delivery { background: #d4edda; color: #155724; }
+.badge-delivered { background: #c3e6cb; color: #155724; }
+.badge-cancelled { background: #f8d7da; color: #721c24; }
+.badge-admin { background: #232f3e; color: #f0a500; }
+.badge-user { background: #f0f2f2; color: #565959; }
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modal { background: #fff; border-radius: 8px; padding: 28px; max-width: 560px; width: 100%; max-height: 90vh; overflow-y: auto; }
+.modal h3 { font-size: 18px; margin: 0 0 20px; }
+.product-form { display: flex; flex-direction: column; gap: 12px; }
+.form-row { display: flex; gap: 12px; }
+.form-row input { flex: 1; }
+.product-form input, .product-form select, .product-form textarea { width: 100%; padding: 9px 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; outline: none; box-sizing: border-box; }
+.product-form input:focus, .product-form select:focus, .product-form textarea:focus { border-color: #f0a500; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 8px; }
+.modal-actions button:first-child { background: #f0f2f2; border: 1px solid #ddd; padding: 9px 20px; border-radius: 6px; cursor: pointer; }
+@media (max-width: 768px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } .admin-table { font-size: 12px; } .admin-table td, .admin-table th { padding: 8px; } }
