@@ -9,7 +9,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: 'http://localhost:5173',
+  origin:process.env.FRONTED_URL,
   credentials: true
 }));
 app.use(express.json());
